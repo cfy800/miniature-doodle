@@ -1,0 +1,15 @@
+{
+  "name": "better-nj-ws",
+  "version": "1.0.0",
+  "description": "",
+  "main": "appws.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node appws.js"
+  },
+  "author": "asdqqqqvvcccccc",
+  "license": "GPL-3.0-or-later",
+  "engines": {
+    "node": ">16.0.0"
+  }
+}
